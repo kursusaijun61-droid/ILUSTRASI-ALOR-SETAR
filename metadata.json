@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Alor Setar AR Tourism 2056",
+  "description": "Sistem simulasi pelancongan masa hadapan (tahun 2056) dan realiti terimbuh (AR) interaktif untuk mercu tanda Alor Setar seperti Menara Alor Setar dan Rumah Merdeka.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
